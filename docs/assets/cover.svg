@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#0B2636"/><stop offset="1" stop-color="#0E5959"/></linearGradient>
+    <linearGradient id="line" x1="1060" y1="300" x2="1460" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#B6DDCB"/><stop offset="1" stop-color="#E4F2C0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="480" rx="24" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#D5EBDE"><path d="M1000 60V420M1100 60V420M1200 60V420M1300 60V420M1400 60V420M1500 60V420M960 100H1540M960 200H1540M960 300H1540M960 400H1540"/></g>
+  <rect x="80" y="69" width="66" height="66" rx="18" fill="#E9F3EC"/>
+  <path d="M94 111H102L110 92L118 118L126 101H133" stroke="#185B4A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="166" y="111" fill="#E8F4EC" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="5">MARKET SIGNALS</text>
+  <text x="78" y="235" fill="#F6FAF6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="82" font-weight="650" letter-spacing="-3">NewsCrypto<tspan fill="#B4D3C1" font-weight="350">Bot</tspan></text>
+  <text x="83" y="290" fill="#C5DDCF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="25">От новости в Telegram до торгового сигнала.</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="2">
+    <rect x="83" y="345" width="135" height="40" rx="20" stroke="#719D87"/><text x="113" y="371" fill="#E2EFE5">INGEST</text>
+    <path d="M234 365H262M254 358L262 365L254 372" stroke="#8BB39C" stroke-width="1.5"/>
+    <rect x="278" y="345" width="152" height="40" rx="20" stroke="#719D87"/><text x="303" y="371" fill="#E2EFE5">ANALYZE</text>
+    <path d="M446 365H474M466 358L474 365L466 372" stroke="#8BB39C" stroke-width="1.5"/>
+    <rect x="490" y="345" width="152" height="40" rx="20" stroke="#719D87"/><text x="532" y="371" fill="#E2EFE5">SIGNAL</text>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#E8F4EC">
+    <rect x="952" y="65" width="560" height="350" rx="26" fill="#092638" fill-opacity=".72" stroke="#679891"/>
+    <text x="993" y="119" font-size="18" letter-spacing="3">SIGNAL WEIGHTS</text>
+    <g transform="translate(993 165)"><text y="7" font-size="21">News</text><rect x="148" y="-8" width="254" height="16" rx="8" fill="#315360"/><rect x="148" y="-8" width="150" height="16" rx="8" fill="#75d6cf"/><text x="480" y="7" text-anchor="end" font-size="22">25%</text></g>
+    <g transform="translate(993 221)"><text y="7" font-size="21">Technical</text><rect x="148" y="-8" width="254" height="16" rx="8" fill="#315360"/><rect x="148" y="-8" width="240" height="16" rx="8" fill="#e4f2c0"/><text x="480" y="7" text-anchor="end" font-size="22">40%</text></g>
+    <g transform="translate(993 277)"><text y="7" font-size="21">Time series</text><rect x="148" y="-8" width="254" height="16" rx="8" fill="#315360"/><rect x="148" y="-8" width="210" height="16" rx="8" fill="#a2c6ec"/><text x="480" y="7" text-anchor="end" font-size="22">35%</text></g>
+    <path d="M993 319H1470" stroke="#426975"/>
+    <text x="993" y="375" font-size="18" letter-spacing="3" fill="#B6DDCB">SHORT   ·   NEUTRAL   ·   LONG</text>
+  </g>
+</svg>
